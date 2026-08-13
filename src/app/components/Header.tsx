@@ -1,10 +1,14 @@
+import { ColorModeToggle } from "./ColorModeToggle";
+
 export function Header() {
   console.log("Is Header an RSC?");
   const total = 99 + 99;
   return (
     <header className="flex w-full items-center justifybetween">
       <span className="text-lg font-bold">My app</span>
-      <span>{total}</span>
+      <span>The total: {total}</span>
+
+      <ColorModeToggle />
     </header>
   );
 }
